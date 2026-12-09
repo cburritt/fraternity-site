@@ -5,7 +5,7 @@ const EXEC_MEMBERS = [
   { name: "Blake Lucchi", image: "assets/images/exec/blake.jpeg", position: "Vice President", major: "Business", hometown: "Lee's Summit, Missouri" },
   { name: "Warren Diefenbacher", image: "assets/images/exec/warren.jpeg", position: "Treasurer", major: "Computer Engineering", hometown: "Lee's Summit, Missouri" },
   { name: "Garrett Woolf", image: "assets/images/exec/garrett.jpeg", position: "Secretary", major: "Business", hometown: "Lenexa, Kansas" },
-  { name: "Joshua F.", image: "assets/images/exec/joshua.jpeg", position: "Chaplain", major: "", hometown: "" },
+  { name: "Joshua F.", image: "assets/images/exec/joshua.jpeg", position: "Chaplain", major: "Marketing", hometown: "Scott City, Kansas" },
   { name: "Abram Marinchek", image: "assets/images/exec/abram.jpeg", position: "External Relations", major: "Civil Engineering", hometown: "Savannah, Missouri" },
   { name: "Braden Thibault", image: "assets/images/exec/braden.jpeg", position: "House Manager", major: "Construction Science", hometown: "Wichita, Kansas" },
   { name: "Dylan Esely", image: "assets/images/exec/dylan.jpeg", position: "Standards Chairman", major: "Chemical Engineering", hometown: "Lee's Summit, Missouri" },
