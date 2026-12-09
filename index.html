@@ -5,6 +5,16 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Pi Kappa Phi | Delta Chi Chapter — Kansas State</title>
   <link rel="stylesheet" href="css/style.css">
+  <script>
+    // only play the intro the first time the home page opens in this tab
+    try {
+      if (sessionStorage.getItem("introSeen")) {
+        document.documentElement.classList.add("intro-seen");
+      } else {
+        sessionStorage.setItem("introSeen", "1");
+      }
+    } catch (e) {}
+  </script>
 </head>
 <body>
   <div class="intro-overlay" aria-hidden="true">
@@ -16,41 +26,157 @@
       <a class="nav-brand" href="index.html">&Pi;&Kappa;&Phi;</a>
       <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
       <ul class="nav-links">
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="rush.html">Rush</a></li>
         <li><a href="exec.html">Exec Council</a></li>
         <li><a href="housing.html">Housing</a></li>
-        <li><a href="rush.html">Rush</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
-  <section class="hero hero-photo intro-timed" style="--house-photo: url('../assets/images/fullhouse.jpeg');" role="img" aria-label="The brothers of Pi Kappa Phi Delta Chi chapter standing in front of the chapter house">
-    <div class="container">
-      <h1>Pi Kappa Phi</h1>
-      <p>The Delta Chi Chapter at Kansas State University. An uncommon and lifelong brotherhood that develops leaders and encourages service to others.</p>
-      <a class="btn" href="rush.html">Rush With Us</a>
-      <a class="btn btn-outline" href="about.html" style="margin-left: 0.75rem;">Learn More</a>
+  <section class="home-hero" aria-label="The brothers of Pi Kappa Phi Delta Chi chapter in front of the chapter house">
+    <div class="home-hero-bg" style="--hero-photo: url('../assets/images/fullhouse.jpeg');"></div>
+    <div class="container home-hero-inner">
+      <p class="eyebrow">Delta Chi Chapter &middot; Kansas State University</p>
+      <h1>Brothers<br>for Life.</h1>
+      <p class="home-hero-lead">Pi Kappa Phi at K-State. A house full of guys who lead, serve and show up for each other.</p>
+      <div class="home-hero-actions">
+        <a class="btn" href="rush.html">Rush &Pi;&Kappa;&Phi;</a>
+        <a class="btn btn-outline" href="housing.html">See the House</a>
+      </div>
+    </div>
+    <a class="scroll-cue" href="#explore" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <section class="home-pillars">
+    <div class="container pillars">
+      <div class="pillar reveal">
+        <span class="pillar-word">Lead</span>
+        <p>Every brother gets a chance to run something, from a committee to the whole chapter.</p>
+      </div>
+      <div class="pillar reveal">
+        <span class="pillar-word">Serve</span>
+        <p>Giving back to The Ability Experience is part of who we are, not a box we check.</p>
+      </div>
+      <div class="pillar reveal">
+        <span class="pillar-word">Belong</span>
+        <p>A group you can count on long after the last final, wherever life takes you.</p>
+      </div>
     </div>
   </section>
 
-  <section>
+  <section class="home-explore" id="explore">
     <div class="container">
-      <h2>Why Join Us</h2>
-      <div class="grid">
-        <div class="card">
-          <h3>Brotherhood</h3>
-          <p>Placeholder copy about lifelong friendships and chapter culture.</p>
-        </div>
-        <div class="card">
-          <h3>Leadership</h3>
-          <p>Placeholder copy about leadership development and campus involvement.</p>
-        </div>
-        <div class="card">
-          <h3>Philanthropy</h3>
-          <p>We raise money and volunteer time for The Ability Experience, Pi Kappa Phi's national philanthropy serving people with disabilities since 1977.</p>
-        </div>
+      <div class="home-head reveal">
+        <p class="eyebrow">Explore</p>
+        <h2>Get to know the chapter</h2>
+      </div>
+      <div class="bento">
+        <a class="tile tile-big reveal" href="rush.html">
+          <img src="assets/images/Konza-PKP.jpg" alt="" loading="lazy" style="object-position: 53% 50%;">
+          <div class="tile-text">
+            <span class="tile-tag">Rush</span>
+            <h3>Find your brothers</h3>
+            <span class="tile-link">Start here &rarr;</span>
+          </div>
+        </a>
+        <a class="tile reveal" href="housing.html">
+          <img src="assets/videos/housetour-poster.jpg" alt="" loading="lazy">
+          <div class="tile-text">
+            <span class="tile-tag">Housing</span>
+            <h3>Step inside 513 Sunset</h3>
+            <span class="tile-link">Take the tour &rarr;</span>
+          </div>
+        </a>
+        <a class="tile reveal" href="exec.html">
+          <img src="assets/images/brotherhood1.jpeg" alt="" loading="lazy">
+          <div class="tile-text">
+            <span class="tile-tag">Exec Council</span>
+            <h3>Meet the guys in charge</h3>
+            <span class="tile-link">See the council &rarr;</span>
+          </div>
+        </a>
+        <a class="tile tile-wide reveal" href="contact.html">
+          <img src="assets/images/Formalpic.jpeg" alt="" loading="lazy" style="object-position: 50% 70%;">
+          <div class="tile-text">
+            <span class="tile-tag">Contact</span>
+            <h3>Talk to a brother</h3>
+            <span class="tile-link">Reach out &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-year alt">
+    <div class="container">
+      <div class="home-head reveal">
+        <p class="eyebrow">A Year in &Pi;&Kappa;&Phi;</p>
+        <h2>Something going on every season</h2>
+      </div>
+      <div class="timeline">
+        <article class="season reveal">
+          <div class="season-photo"><img src="assets/images/mudball1.jpeg" alt="A group of brothers outside on a sunny fall day" loading="lazy"></div>
+          <div class="season-body">
+            <span class="season-label">Fall</span>
+            <h3>Rush Season</h3>
+            <p>New faces move in, the new member class comes together and the house fills back up for a new year.</p>
+          </div>
+        </article>
+        <article class="season reveal">
+          <div class="season-photo"><img src="assets/images/skipic.jpeg" alt="A group of brothers skiing and snowboarding in the mountains" loading="lazy"></div>
+          <div class="season-body">
+            <span class="season-label">Winter</span>
+            <h3>Snow Days</h3>
+            <p>When it snows, the guys take sleds down the hill right outside the house, and winter brings ice skating mixers. Over break, a few of the guys who ski and snowboard head out to the mountains together.</p>
+          </div>
+        </article>
+        <article class="season reveal">
+          <div class="season-photo"><img src="assets/images/Formalpic.jpeg" alt="The chapter and dates holding the Pi Kappa Phi flag at formal" loading="lazy"></div>
+          <div class="season-body">
+            <span class="season-label">Spring</span>
+            <h3>Formal</h3>
+            <p>Suits on, dates invited, and a weekend away to close out the year the right way.</p>
+          </div>
+        </article>
+        <article class="season season-cause reveal">
+          <div class="season-photo"><img src="assets/images/philobike.jpg" alt="A brother riding a stationary bike while getting sprayed with water at a philanthropy event" loading="lazy" style="object-position: 50% 38%;"></div>
+          <div class="season-body">
+            <span class="season-label">All Year</span>
+            <h3>The Ability Experience</h3>
+            <p>Our national philanthropy. We fundraise and volunteer for people with disabilities all year long.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="home-social">
+    <div class="container">
+    <div class="social-row reveal">
+      <div>
+        <p class="eyebrow">Follow Along</p>
+        <h2>@ksupikapp</h2>
+        <p class="social-sub">Event recaps, rush updates and everything in between.</p>
+      </div>
+      <div class="social-links">
+        <a class="social-pill" href="https://www.instagram.com/ksupikapp/" target="_blank" rel="noopener">Instagram</a>
+        <a class="social-pill" href="https://www.facebook.com/KSUPiKapp/" target="_blank" rel="noopener">Facebook</a>
+        <a class="social-pill" href="https://x.com/pikappkstate" target="_blank" rel="noopener">X</a>
+      </div>
+    </div>
+    </div>
+  </section>
+
+  <section class="home-cta">
+    <div class="container reveal">
+      <span class="cta-mark" aria-hidden="true">&Pi;&Kappa;&Phi;</span>
+      <h2>Your spot is waiting.</h2>
+      <p>Fill out the interest form and a brother will reach out.</p>
+      <div class="home-hero-actions">
+        <a class="btn" href="rush.html#interest-form">Fill Out the Interest Form</a>
+        <a class="btn btn-outline" href="contact.html">Talk to Recruitment</a>
       </div>
     </div>
   </section>

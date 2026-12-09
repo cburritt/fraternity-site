@@ -13,71 +13,156 @@
       <button class="nav-toggle" aria-label="Toggle navigation">&#9776;</button>
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About</a></li>
+        <li><a href="rush.html" aria-current="page">Rush</a></li>
         <li><a href="exec.html">Exec Council</a></li>
         <li><a href="housing.html">Housing</a></li>
-        <li><a href="rush.html">Rush</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
 
-  <section class="hero hero-photo hero-banner" style="--house-photo: url('../assets/images/Konza-PKP.jpg');" role="img" aria-label="Pi Kappa Phi brothers at Konza Prairie">
+  <div class="rush-banner">
+    <img src="assets/images/Konza-PKP.jpg" alt="A Pi Kappa Phi brother holding the chapter flag at sunset on the Konza Prairie">
+  </div>
+
+  <section class="rush-intro">
     <div class="container">
-      <h1>Rush Delta Chi</h1>
-      <p>Interested in Pi Kappa Phi at Kansas State? Fill out the form below and we'll follow up with dates and details.</p>
+      <p class="eyebrow">Delta Chi Chapter &middot; Kansas State</p>
+      <h1>Rush Pi Kappa Phi</h1>
+      <p class="lead">Find an uncommon and lifelong brotherhood at K-State. Fill out the interest form and a brother will reach out with dates and details.</p>
+      <div class="btn-row">
+        <a class="btn" href="#interest-form">Fill Out the Interest Form</a>
+        <a class="btn btn-outline" href="housing.html">Tour the House</a>
+      </div>
     </div>
   </section>
 
   <section class="alt">
     <div class="container">
-      <h2 style="text-align: center;">Interest Form</h2>
-      <!--
-        Swap YOUR_FORM_ID below for a real Formspree endpoint (formspree.io),
-        or replace this <form> with a plain mailto: link if you'd rather not
-        set up a form service for the POC.
-      -->
-      <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST" novalidate>
-        <div class="form-grid">
-          <div>
-            <label for="first-name">First Name</label>
-            <input type="text" id="first-name" name="first_name" required>
-          </div>
-          <div>
-            <label for="last-name">Last Name</label>
-            <input type="text" id="last-name" name="last_name" required>
-          </div>
-          <div>
-            <label for="phone">Phone Number</label>
-            <input type="tel" id="phone" name="phone" required>
-          </div>
-          <div>
-            <label for="hometown">Hometown</label>
-            <input type="text" id="hometown" name="hometown" required>
-          </div>
-          <div>
-            <label for="gpa">Current GPA</label>
-            <input type="text" id="gpa" name="gpa" placeholder="e.g. 3.75" required>
-          </div>
-          <div>
-            <label for="grad-year">Estimated College Graduation Year</label>
-            <input type="text" id="grad-year" name="grad_year" placeholder="e.g. 2029" required>
-          </div>
+      <div class="section-head">
+        <h2>Why Rush &Pi;&Kappa;&Phi;</h2>
+        <p>More than a house. A group of guys who push each other to be better in school, on campus and for life.</p>
+      </div>
+      <div class="grid">
+        <div class="card">
+          <h3>Brotherhood</h3>
+          <p>Friendships that last well past graduation, built on shared values and real support.</p>
         </div>
-        <div>
-          <label for="activities">Sports/Clubs/Activities Involved In</label>
-          <textarea id="activities" name="activities" rows="3" required></textarea>
+        <div class="card">
+          <h3>Leadership</h3>
+          <p>Run for exec council, chair a committee and build skills that carry into internships and careers.</p>
         </div>
-        <div>
-          <label for="message">Why Are You Interested in Joining Pi Kappa Phi?</label>
-          <textarea id="message" name="message" rows="4" required></textarea>
+        <div class="card">
+          <h3>Philanthropy</h3>
+          <p>We raise money and volunteer for The Ability Experience, serving people with disabilities since 1977.</p>
         </div>
-        <div>
-          <label for="referral">Who Referred You? (if applicable)</label>
-          <input type="text" id="referral" name="referral">
+        <div class="card">
+          <h3>The House</h3>
+          <p>A quiet study room, a rec room with pool and ping pong, and a backyard with basketball, sand volleyball and pickleball courts.</p>
         </div>
-        <button class="btn" type="submit">Submit Interest</button>
-      </form>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="section-head">
+        <h2>Life in the Chapter</h2>
+      </div>
+      <div class="photo-strip">
+        <figure>
+          <img src="assets/images/mudball1.jpeg" alt="Six brothers with their arms around each other outside" loading="lazy">
+          <figcaption>Brotherhood</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/images/concertbetter.jpg" alt="Six brothers arm in arm in the upper deck at a concert" loading="lazy" style="object-position: 50% 50%;">
+          <figcaption>Concerts</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/images/Formalpic.jpeg" alt="The chapter and dates holding the Pi Kappa Phi flag by a lake at formal" loading="lazy">
+          <figcaption>Formal</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>How Rush Works</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>Fill out the form</h3>
+          <p>Takes about two minutes. Tell us a little about yourself.</p>
+        </div>
+        <div class="step">
+          <h3>We reach out</h3>
+          <p>A brother will text you with upcoming rush events and answer any questions.</p>
+        </div>
+        <div class="step">
+          <h3>Meet the guys</h3>
+          <p>Come by the house, hang out with the chapter and see if it's the right fit.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="form-panel" id="interest-form">
+        <div class="section-head">
+          <h2>Interest Form</h2>
+          <p>Fill this out and we'll be in touch.</p>
+        </div>
+        <!-- answers go straight to the google form, each name="entry.###" matches one question there -->
+        <form class="interest-form" action="https://docs.google.com/forms/d/e/1FAIpQLSfaQZGwORr7_ZmctQE8ee-mdCrKhLxh1_CP9m7fq6rG0WoJ9w/formResponse" method="POST" novalidate>
+          <div class="form-grid">
+            <div>
+              <label for="full-name">Name (First and Last)</label>
+              <input type="text" id="full-name" name="entry.877086558" required>
+            </div>
+            <div>
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="entry.1498135098" required>
+            </div>
+            <div>
+              <label for="hometown">Hometown</label>
+              <input type="text" id="hometown" name="entry.1424661284" required>
+            </div>
+            <div>
+              <label for="major">Major</label>
+              <input type="text" id="major" name="entry.1183307688" required>
+            </div>
+            <div>
+              <label for="gpa">Current GPA</label>
+              <input type="text" id="gpa" name="entry.2606285" placeholder="e.g. 3.75" required>
+            </div>
+            <div>
+              <label for="grad-year">Estimated College Graduation Year</label>
+              <input type="text" id="grad-year" name="entry.1095603979" placeholder="e.g. 2029" required>
+            </div>
+          </div>
+          <div>
+            <label for="activities">Sports/Clubs/Activities Involved In</label>
+            <textarea id="activities" name="entry.150131989" rows="3" required></textarea>
+          </div>
+          <div>
+            <label for="message">Why Are You Interested in Joining Pi Kappa Phi?</label>
+            <textarea id="message" name="entry.226254830" rows="3" required></textarea>
+          </div>
+          <div>
+            <label for="referral">Who Referred You? (if applicable)</label>
+            <input type="text" id="referral" name="entry.1376413864">
+          </div>
+          <button class="btn" type="submit">Submit Interest</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
+        <div class="form-thanks" hidden>
+          <h3>Thanks, you're all set!</h3>
+          <p>Thank you for completing this form and taking the first step in joining a brotherhood that lasts a lifetime. A brother will reach out soon.</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -88,6 +173,7 @@
     </div>
   </footer>
 
+  <script src="js/interest-form.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>
