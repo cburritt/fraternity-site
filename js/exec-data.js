@@ -1,15 +1,16 @@
-// Fill in position / major / hometown for each person as you get them.
-// Reorder this array to control display order (e.g. President first).
+// fill in position / major / hometown for each person as you get them
+// reorder this array to control display order
 const EXEC_MEMBERS = [
-  { name: "Jimmy Madden", image: "assets/images/jimmy.jpeg", position: "President", major: "Biomedical Engineering", hometown: "Wichita, Kansas" },
-  { name: "Nate Thompson", image: "assets/images/nate.jpeg", position: "Vice President", major: "Construction Science", hometown: "Lee's Summit, Missouri" },
-  { name: "Cooper Contrucci", image: "assets/images/cooper.jpeg", position: "Treasurer", major: "Supply Chain Management", hometown: "Overland Park, Kansas" },
-  { name: "Caden Burritt", image: "assets/images/caden.jpeg", position: "Secretary", major: "Computer Science", hometown: "Olathe, Kansas" },
-  { name: "Owen Ohmes", image: "assets/images/owenO.jpeg", position: "Historian", major: "Business Administration", hometown: "Jordan, Minnesota" },
-  { name: "Drew Gunter", image: "assets/images/drew.jpeg", position: "Risk Manager", major: "Mechanical Engineering", hometown: "Olathe, Kansas" },
-  { name: "Dylan Esely", image: "assets/images/dylan.jpeg", position: "Chaplain", major: "Chemical Engineering", hometown: "Lee's Summit, Missouri" },
-  { name: "Eric Schuetz", image: "assets/images/eric.jpeg", position: "Standards Chairman", major: "Mechanical Engineering", hometown: "Omaha, Nebraska" },
-  { name: "Gavin Rice", image: "assets/images/gavin.jpeg", position: "External Relations", major: "Finance", hometown: "Leawood, Kansas" },
-  { name: "Owen Peterson", image: "assets/images/owen.jpeg", position: "Social Chair", major: "Architectural Engineering", hometown: "Colorado Springs, Colorado" },
-  { name: "Seth Mason", image: "assets/images/seth.jpeg", position: "Warden", major: "Communication Studies", hometown: "Hugoton, Kansas" },
+  { name: "Nate Thompson", image: "assets/images/exec/nate.jpeg", position: "President", major: "Construction Science", hometown: "Lee's Summit, Missouri" },
+  { name: "Blake Lucchi", image: "assets/images/exec/blake.jpeg", position: "Vice President", major: "Business", hometown: "Lee's Summit, Missouri" },
+  { name: "Warren Diefenbacher", image: "assets/images/exec/warren.jpeg", position: "Treasurer", major: "Computer Engineering", hometown: "Lee's Summit, Missouri" },
+  { name: "Garrett Woolf", image: "assets/images/exec/garrett.jpeg", position: "Secretary", major: "Business", hometown: "Lenexa, Kansas" },
+  { name: "Joshua F.", image: "assets/images/exec/joshua.jpeg", position: "Chaplain", major: "", hometown: "" },
+  { name: "Abram Marinchek", image: "assets/images/exec/abram.jpeg", position: "External Relations", major: "Civil Engineering", hometown: "Savannah, Missouri" },
+  { name: "Braden Thibault", image: "assets/images/exec/braden.jpeg", position: "House Manager", major: "Construction Science", hometown: "Wichita, Kansas" },
+  { name: "Dylan Esely", image: "assets/images/exec/dylan.jpeg", position: "Standards Chairman", major: "Chemical Engineering", hometown: "Lee's Summit, Missouri" },
+  { name: "Jacob Muntzel", image: "assets/images/exec/jacob.jpeg", position: "Warden", major: "Personal Financial Planning", hometown: "Shawnee, Kansas" },
+  { name: "Luca Simmons", image: "assets/images/exec/luca.jpeg", position: "Philanthropy Chair", major: "Kinesiology", hometown: "Lee's Summit, Missouri" },
+  { name: "Sam Frederick", image: "assets/images/exec/sam.jpeg", position: "Social Chair", major: "Business", hometown: "Louisburg, Kansas" },
+  { name: "Vincent Amato", image: "assets/images/exec/vincent.jpeg", position: "Risk Manager", major: "Architecture, Pre-Law", hometown: "Palm Beach, Florida" },
 ];
